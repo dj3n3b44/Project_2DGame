@@ -76,9 +76,7 @@
                         <!-- Default configuration for running with: mvn clean javafx:run -->
                         <id>default-cli</id>
                         <configuration>
-                            <mainClass>
-                                universite_paris8.iut.ddiallo.sae_dev/universite_paris8.iut.ddiallo.sae_dev.HelloApplication
-                            </mainClass>
+                            <mainClass>universite_paris8.iut.wad.sae_dev/universite_paris8.iut.wad.sae_dev.Main</mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
                             <jlinkImageName>app</jlinkImageName>
