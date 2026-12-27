@@ -14,9 +14,21 @@ Jeu 2D en Java et JavaFX, réalisé en équipe dans le cadre du BUT Informatique
 - Architecture MVC : packages `Modele`, `Vue` et `Controleur`
 
 ## 🚀 Lancer le jeu
+Prérequis : un JDK 17 ou plus récent.
+
+### Avec IntelliJ IDEA
 1. Cloner le dépôt.
-2. Ouvrir le dossier `code` dans IntelliJ IDEA comme projet Maven, avec un JDK 17 ou plus récent.
+2. Ouvrir le dossier `code` comme projet Maven.
 3. Exécuter la classe `universite_paris8.iut.wad.sae_dev.Main`.
+
+### Avec Maven
+Maven doit être installé.
+
+```bash
+git clone https://github.com/dj3n3b44/Project_2DGame.git
+cd Project_2DGame/code
+mvn javafx:run
+```
 
 ## ⌨️ Commandes
 | Action | Commande |
